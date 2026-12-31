@@ -51,6 +51,9 @@ const translations = {
     "projects.p2": "Website with a custom event calendar for the Her Ground Foundation.",
     "projects.p3": "Native iOS app for keeping your memories, built with SwiftUI.",
     "projects.p4": "Job application tracker with deadline alerts and email reminders.",
+    "new.sa": "A habit tracker that turns daily tasks into a game. In a 48-hour hackathon, I led our team of four and designed and built the whole front end.",
+    "new.ll": "In progress: a browser tool for learning how FPGA chips work, with a logic cell you can test and a live circuit diagram.",
+    "new.mk": "Launching February 2027: a client website with home, booking and review pages. Booking rules block past and overlapping time slots.",
     // ---------- new sections (redesign) ----------
     "nav.skip": "Skip to content",
     "hero.title1": "Hi, I'm Soumeya.",
@@ -96,7 +99,7 @@ const translations = {
     "faq.q2": "What kind of role are you looking for?",
     "faq.a2": "A software internship for Summer 2027. So far I've built a Spring Boot API, full-stack web apps and a native iOS app, and I'm keen to keep learning on a real team.",
     "faq.q3": "Where can I see your work?",
-    "faq.a3": "Every project has a case study and its code on GitHub. The Her Ground Foundation website is also live online.",
+    "faq.a3": "Most projects have a case study or their code on GitHub. The Her Ground Foundation website is also live online.",
     "faq.q4": "Which technologies do you use most?",
     "faq.a4": "Java and Spring Boot, JavaScript and React, Python and SQL, with Git for everything. On iOS I use Swift, SwiftUI and Firebase.",
     "faq.q5": "Do you work in French and English?",
@@ -154,8 +157,8 @@ const translations = {
     "journey.job1Desc": "Bilingual support, problem solving, and Microsoft Office documentation.",
     "journey.job2Title": "Student Maintenance Administration",
     "journey.job2Desc": "SharePoint management, record keeping, and Excel data processing.",
-    "journey.job3Title": "Content & Web Designer",
-    "journey.job3Desc": "Creating engaging graphics and building community visual campaigns.",
+    "journey.job3Title": "Web Developer (Volunteer)",
+    "journey.job3Desc": "Building and maintaining the organization’s website.",
 
     // ---------- index.html · contact ----------
     "contact.title": "Contact Me",
@@ -384,6 +387,9 @@ const translations = {
     "projects.p2": "Site web avec calendrier d'événements sur mesure pour la Her Ground Foundation.",
     "projects.p3": "Application iOS native pour garder ses souvenirs, créée avec SwiftUI.",
     "projects.p4": "Suivi de candidatures avec alertes de dates limites et rappels par courriel.",
+    "new.sa": "Un suivi d’habitudes qui transforme les tâches quotidiennes en jeu. Lors d’un hackathon de 48 heures, j’ai dirigé notre équipe de quatre et conçu et développé toute l’interface.",
+    "new.ll": "En cours : un outil web pour apprendre le fonctionnement des puces FPGA, avec une cellule logique à tester et un schéma en direct.",
+    "new.mk": "Lancement en février 2027 : un site client avec pages d’accueil, de réservation et d’avis. Les règles de réservation bloquent les créneaux passés ou qui se chevauchent.",
     // ---------- nouvelles sections (redesign) ----------
     "nav.skip": "Passer au contenu",
     "hero.title1": "Bonjour, je suis Soumeya.",
@@ -429,7 +435,7 @@ const translations = {
     "faq.q2": "Quel type de poste recherchez-vous?",
     "faq.a2": "Un stage en développement logiciel pour l'été 2027. J'ai déjà conçu une API Spring Boot, des applications web complètes et une application iOS native, et j'ai hâte de continuer à apprendre au sein d'une vraie équipe.",
     "faq.q3": "Où puis-je voir vos réalisations?",
-    "faq.a3": "Chaque projet a une étude de cas et son code sur GitHub. Le site de la Her Ground Foundation est aussi en ligne.",
+    "faq.a3": "La plupart des projets ont une étude de cas ou leur code sur GitHub. Le site de la Her Ground Foundation est aussi en ligne.",
     "faq.q4": "Quelles technologies utilisez-vous le plus?",
     "faq.a4": "Java et Spring Boot, JavaScript et React, Python et SQL, avec Git pour tout. Sur iOS, j'utilise Swift, SwiftUI et Firebase.",
     "faq.q5": "Travaillez-vous en français et en anglais?",
@@ -487,8 +493,8 @@ const translations = {
     "journey.job1Desc": "Soutien bilingue, résolution de problèmes et documentation avec la suite Microsoft Office.",
     "journey.job2Title": "Administration de l'entretien (poste étudiant)",
     "journey.job2Desc": "Gestion de SharePoint, tenue de dossiers et traitement de données dans Excel.",
-    "journey.job3Title": "Conception de contenu et web",
-    "journey.job3Desc": "Création de visuels accrocheurs et de campagnes visuelles pour la communauté.",
+    "journey.job3Title": "Développement web (bénévole)",
+    "journey.job3Desc": "Création et entretien du site web de l’organisme.",
 
     // ---------- index.html · contact ----------
     "contact.title": "Me contacter",
